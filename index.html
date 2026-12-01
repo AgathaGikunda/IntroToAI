@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intro to AI: Study Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#2E545C;--teal2:#3F6E78;--sage:#E4EEE9;--card:#F4F6F5;--line:#DCE4E1;--ink:#27363B;--muted:#5B6E72;--coral:#A85F33;--bg:#FCFDFC}
+*{box-sizing:border-box}body{margin:0;font:18px/1.6 Carlito,Calibri,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--teal);color:#fff;padding:14px 24px;display:flex;align-items:center;gap:16px;position:sticky;top:0;z-index:5}
+header h1{font:700 24px Caladea,Georgia,serif;margin:0;color:#fff}#menu{display:none;background:none;border:1px solid #8FB4A3;color:#fff;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
+.wrap{display:flex;max-width:1200px;margin:0 auto}
+nav{width:270px;flex:none;padding:24px 16px;position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;border-right:1px solid var(--line)}
+nav a{display:block;padding:8px 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:16px}nav a:hover{background:var(--card)}nav a.on{background:var(--sage);color:var(--teal);font-weight:700}
+main{flex:1;min-width:0;padding:32px 40px 80px;max-width:860px}
+section{display:none}section.on{display:block}
+h1,h2,h3{font-family:Caladea,Georgia,serif;color:var(--teal);line-height:1.2}main h1{font-size:38px;margin:0 0 4px}h2{font-size:28px;margin-top:36px}
+a{color:var(--teal2)}em{color:var(--muted)}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:16px;display:block;overflow-x:auto}th{background:var(--teal);color:#fff;text-align:left}th,td{padding:9px 12px;border:1px solid var(--line);vertical-align:top}tr:nth-child(even) td{background:var(--card)}
+blockquote{margin:16px 0;padding:12px 20px;background:var(--sage);border-left:5px solid var(--teal2);border-radius:4px}blockquote p{margin:6px 0}
+details{margin:8px 0 20px;border:1px solid var(--line);border-radius:6px;background:var(--card)}summary{cursor:pointer;padding:10px 14px;font-weight:700;color:var(--teal)}details[open] summary{border-bottom:1px solid var(--line)}.ans{padding:4px 16px}
+.steps{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0}.step{background:var(--teal);color:#fff;border-radius:6px;padding:10px 14px;font-size:16px}.step b{display:block;font:700 20px Caladea,serif;color:#CFE0D8}.arrow{color:var(--teal2);font-size:22px}
+hr{border:none;border-top:1px solid var(--line);margin:32px 0 16px}
+@media(max-width:800px){#menu{display:block}nav{display:none;position:fixed;top:60px;left:0;right:0;background:var(--bg);z-index:4;width:auto;height:auto;max-height:80vh;border-bottom:1px solid var(--line)}nav.open{display:block}main{padding:20px}}
+</style></head><body>
+<header><button id="menu" aria-label="Show contents">☰ Contents</button><h1>Intro to AI: Study Guide</h1></header>
+<div class="wrap"><nav id="nav"><a href="#home" data-id="home">Home</a><a href="#start-here" data-id="start-here">1. Start here</a><a href="#key-words" data-id="key-words">2. Key words</a><a href="#how-ai-tools-work" data-id="how-ai-tools-work">3. How every AI tool works</a><a href="#health-care" data-id="health-care">4. Unit 1: Health care</a><a href="#finance" data-id="finance">5. Unit 2: Finance</a><a href="#manufacturing" data-id="manufacturing">6. Unit 3: Manufacturing</a><a href="#agriculture" data-id="agriculture">7. Unit 4: Agriculture</a><a href="#big-ideas" data-id="big-ideas">8. Big ideas across units</a><a href="#practice-questions" data-id="practice-questions">9. Practice questions</a><a href="#short-answers" data-id="short-answers">10. Short-answer practice</a></nav><main><section id="home"><h1>Intro to AI 🤖</h1>
+<p>Welcome! This is the study guide for <strong>Intro to AI: AI at Work</strong>. It walks you through everything you need for the end-of-semester exam, one short page at a time.</p>
+<h2>How it works</h2>
+<ul>
+<li><strong>10 short pages.</strong> Each takes about 10 minutes.</li>
+<li><strong>Go in order.</strong> Every page has <strong>← back</strong> and <strong>next →</strong> links at the bottom.</li>
+<li><strong>Check yourself</strong> at the end of each page. Answers are hidden: think first, <em>then</em> click <strong>▸ Show answer</strong>.</li>
+</ul>
+<p>👉 <strong><a href="#start-here">Start here</a></strong></p>
+<h2>Contents</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Page</th>
+<th>What's in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="#start-here">Start here</a></td>
+<td>How the exam works and how to use this guide</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="#key-words">Key words</a></td>
+<td>The words every question uses</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="#how-ai-tools-work">How every AI tool works</a></td>
+<td>The six steps every tool follows, and what goes wrong</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="#health-care">Unit 1: Health care</a></td>
+<td>Scores, thresholds, the cost proxy, accountability</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="#finance">Unit 2: Finance</a></td>
+<td>Fraud, scorecards, proxies, fair denial letters</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="#manufacturing">Unit 3: Manufacturing</a></td>
+<td>Defect cameras, predictive maintenance, watching workers</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="#agriculture">Unit 4: Agriculture</a></td>
+<td>Leaf Lab, harvest forecasts, whose farm data</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="#big-ideas">Big ideas across units</a></td>
+<td>Five ideas that connect every unit</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="#practice-questions">Practice questions</a></td>
+<td>16 scenario questions, answers hidden until you click</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="#short-answers">Short-answer practice</a></td>
+<td>4 short answers with model answers</td>
+</tr>
+</tbody>
+</table>
+<h2>The course at a glance</h2>
+<table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>Sector</th>
+<th>The lab you did</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Health care</td>
+<td>Threshold Lab: who gets flagged at a rural clinic</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Finance</td>
+<td>Scorecard Lab: points, proxies and a fair denial letter</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Manufacturing</td>
+<td>Defect Lab and Sensor Lab: cameras and vibration alerts</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Agriculture</td>
+<td>Leaf Lab: lab photos vs field photos</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>Made for students of Intro to AI. Found a mistake or something confusing? Tell your teacher.</em></p></section><section id="start-here"><h1>Start here</h1>
+<p><em>Step 1 of 10</em></p>
+<p>The final exam covers <strong>AI at Work</strong>: health care, finance, manufacturing and agriculture.</p>
+<p>Most questions are short <strong>scenarios</strong>: a real-world situation, then a question about what is happening or what someone should do. You don't need to memorise long lists of numbers. You need to <strong>use the ideas</strong>.</p>
+<h2>How to work through this guide</h2>
+<ol>
+<li>Go through the pages <strong>in order</strong>. Each one takes about 10 minutes.</li>
+<li>At the end of each page, try the <strong>Check yourself</strong> questions <em>before</em> you click to see the answer.</li>
+<li>Do the <strong>practice questions</strong> last, like a mini exam.</li>
+<li>Got one wrong? Go back to that unit's page and reread it.</li>
+</ol>
+<h2>Exam tips</h2>
+<ul>
+<li>Read the scenario twice. Find <strong>who uses the tool</strong>, <strong>what it predicts</strong>, and <strong>who could be harmed</strong>.</li>
+<li>Be suspicious of answers that say <em>always</em>, <em>never</em> or <em>cannot be wrong</em>. AI tools can always be wrong.</li>
+<li>The longest answer is not always the right one. Check each option against the scenario.</li>
+<li>For short answers, use the class sentence starter: <em>"The model was trained on … so when it saw … it …"</em></li>
+</ul>
+<hr />
+<p><a href="#home">← Back to the README</a> · <a href="#home">Contents</a> · <a href="#key-words">Key words →</a></p></section><section id="key-words"><h1>Key words</h1>
+<p><em>Step 2 of 10</em></p>
+<p>These words come up in every unit. If you can explain each one <strong>with an example</strong>, you're ready for most of the exam.</p>
+<h2>Words about how a model learns</h2>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>What it means</th>
+<th>Example from class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Model</strong></td>
+<td>A program that learned patterns from examples and uses them to guess about something new</td>
+<td>The leaf model that says Healthy or Blight</td>
+</tr>
+<tr>
+<td><strong>Training data</strong></td>
+<td>The examples a model learns from</td>
+<td>12 Healthy + 12 Blight leaf photos</td>
+</tr>
+<tr>
+<td><strong>Label</strong></td>
+<td>The right answer people attached to each training example</td>
+<td>"Good" or "Defect" on each part photo</td>
+</tr>
+<tr>
+<td><strong>Test data</strong></td>
+<td>New examples the model has never seen, used to check it</td>
+<td>Bag B test cards T01–T10</td>
+</tr>
+<tr>
+<td><strong>Fair test</strong></td>
+<td>Testing only on examples that were <em>not</em> used in training</td>
+<td>Never putting L or F leaf photos into training</td>
+</tr>
+</tbody>
+</table>
+<h2>Words about a model's answers</h2>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>What it means</th>
+<th>Example from class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Score</strong></td>
+<td>A number from 0 to 1; higher = "looks more like the cases it was taught to flag"</td>
+<td>A chest scan scored 0.82</td>
+</tr>
+<tr>
+<td><strong>Threshold</strong></td>
+<td>The cut-off score: at or above it, the case is flagged</td>
+<td>The clinic set its threshold at 0.60</td>
+</tr>
+<tr>
+<td><strong>Confidence</strong></td>
+<td>How sure the model <em>says</em> it is. It can be confident and still wrong</td>
+<td>"Healthy, 95%" on a sick leaf</td>
+</tr>
+<tr>
+<td><strong>Accuracy</strong></td>
+<td>Number right ÷ number tested</td>
+<td>6 right of 8 = 75%</td>
+</tr>
+<tr>
+<td><strong>Miss</strong> (false negative)</td>
+<td>It was a real problem, but the tool said it was fine</td>
+<td>A cracked part called "Good"</td>
+</tr>
+<tr>
+<td><strong>False alarm</strong> (false positive)</td>
+<td>It was fine, but the tool flagged it</td>
+<td>A healthy patient flagged as urgent</td>
+</tr>
+<tr>
+<td><strong>Forecast range</strong></td>
+<td>A prediction given as low–high, because models miss by a typical amount</td>
+<td>"3.2 to 4.0 tonnes per hectare"</td>
+</tr>
+</tbody>
+</table>
+<h2>Words about fairness and responsibility</h2>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>What it means</th>
+<th>Example from class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Proxy</strong></td>
+<td>A stand-in measure used because the real thing is hard to measure. It can be unfair</td>
+<td>Health-care costs used instead of how sick someone is</td>
+</tr>
+<tr>
+<td><strong>Bias</strong></td>
+<td>A tool works worse for some groups, often because of its data or its proxy</td>
+<td>A scorecard that marks down people with no credit card</td>
+</tr>
+<tr>
+<td><strong>Human in the loop</strong></td>
+<td>A trained person checks the output and can overrule it</td>
+<td>A nurse reviews every flag</td>
+</tr>
+<tr>
+<td><strong>Accountability</strong></td>
+<td>Someone stays responsible, and people harmed can challenge the decision</td>
+<td>The WHO principle in the health unit</td>
+</tr>
+<tr>
+<td><strong>Red team</strong></td>
+<td>A group that tries to find weaknesses in a design before it is used</td>
+<td>Red-teaming the fair scorecard</td>
+</tr>
+<tr>
+<td><strong>Change log</strong></td>
+<td>A record of what changed in a design and why</td>
+<td>Logging a new label after the red team</td>
+</tr>
+</tbody>
+</table>
+<h2>Check yourself</h2>
+<p><strong>1.</strong> A model says "Blight, 97%". Is that its accuracy or its confidence?</p>
+<details><summary>Show answer</summary><div class="ans"><p><strong>Confidence.</strong> It is how sure the model says it is about <em>this</em> photo. Accuracy is worked out by testing many photos and counting how many it got right.</p></div></details>
+<p><strong>2.</strong> A tool calls a fraudulent payment "OK". Miss or false alarm?</p>
+<details><summary>Show answer</summary><div class="ans"><p><strong>Miss</strong> (false negative): there was a real problem and the tool said it was fine.</p></div></details>
+<hr />
+<p><a href="#start-here">← Start here</a> · <a href="#home">Contents</a> · <a href="#how-ai-tools-work">How every AI tool works →</a></p></section><section id="how-ai-tools-work"><h1>How every AI tool works</h1>
+<p><em>Step 3 of 10</em></p>
+<p>Every tool we studied, from the triage helper to the leaf app, follows the <strong>same six steps</strong>. If a question confuses you, ask: <em>which step is going wrong here?</em></p>
+<div class="steps"><div class="step"><b>1</b>Collect data</div><span class="arrow">→</span><div class="step"><b>2</b>Label it</div><span class="arrow">→</span><div class="step"><b>3</b>Train the model</div><span class="arrow">→</span><div class="step"><b>4</b>Test it fairly</div><span class="arrow">→</span><div class="step"><b>5</b>Set a threshold</div><span class="arrow">→</span><div class="step"><b>6</b>Use it with a human</div></div>
+<ol>
+<li><strong>Collect data.</strong> Many examples: scans, loan records, part photos, leaf photos, sensor readings.</li>
+<li><strong>Label it.</strong> People attach the right answer to each example. A bad label (a proxy) teaches the wrong thing.</li>
+<li><strong>Train the model.</strong> It looks for patterns that separate the labels.</li>
+<li><strong>Test it fairly.</strong> Use new examples it has never seen, and check each group separately.</li>
+<li><strong>Set a threshold.</strong> Decide what score counts as a flag. This trades misses against false alarms.</li>
+<li><strong>Use it with a human.</strong> A trained person checks the output, can overrule it, and stays accountable.</li>
+</ol>
+<h2>Three things that go wrong again and again</h2>
+<blockquote>
+<p><strong>1. The data is not like the real world.</strong>
+A model trained on city hospital patients, lab leaf photos or one kind of defect does worse on anything different.</p>
+<p><strong>2. The label is a proxy.</strong>
+Cost instead of illness; card history instead of reliability.
+<strong>The proxy test:</strong> <em>who gets less of this measure for reasons that have nothing to do with what we really want?</em></p>
+<p><strong>3. One number hides a group.</strong>
+"95% accurate" overall can still mean the tool fails one group badly. Always check groups separately.</p>
+</blockquote>
+<h2>Misses vs false alarms</h2>
+<p>Moving the threshold <strong>never makes the model smarter</strong>. It only moves the cut-off.</p>
+<table>
+<thead>
+<tr>
+<th>If you…</th>
+<th>You flag…</th>
+<th>Misses</th>
+<th>False alarms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Raise</strong> the threshold</td>
+<td>fewer cases</td>
+<td>go <strong>up</strong></td>
+<td>go <strong>down</strong></td>
+</tr>
+<tr>
+<td><strong>Lower</strong> the threshold</td>
+<td>more cases</td>
+<td>go <strong>down</strong></td>
+<td>go <strong>up</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The right threshold depends on <strong>which mistake is worse</strong> and <strong>how many cases people can check</strong>.</p>
+<h2>Check yourself</h2>
+<p><strong>1.</strong> A school raises the threshold on a tool that flags students who may fail. What happens to misses?</p>
+<details><summary>Show answer</summary><div class="ans"><p><strong>Misses go up.</strong> Fewer students are flagged, so more students who really need help are not flagged.</p></div></details>
+<p><strong>2.</strong> A tool is 95% accurate overall. Why might that still be a problem?</p>
+<details><summary>Show answer</summary><div class="ans"><p>The 5% it gets wrong could all be in one group. Check the results <strong>for each group separately</strong>.</p></div></details>
+<hr />
+<p><a href="#key-words">← Key words</a> · <a href="#home">Contents</a> · <a href="#health-care">Unit 1: Health care →</a></p></section><section id="health-care"><h1>Unit 1: Health care</h1>
+<p><em>Step 4 of 10</em></p>
+<blockquote>
+<p><strong>In one sentence:</strong> a health AI score is <em>evidence</em> for a clinician, not a diagnosis, and the threshold decides who is missed.</p>
+</blockquote>
+<h2>What a score means</h2>
+<p>An imaging tool gives a chest scan <strong>0.82</strong>. That means the scan looks a lot like scans from past patients who had the disease.</p>
+<ul>
+<li>❌ It is <strong>not</strong> an 82% chance of illness.</li>
+<li>❌ It is <strong>not</strong> a diagnosis.</li>
+<li>✅ A doctor still has to check.</li>
+</ul>
+<h2>The Threshold Lab in 60 seconds</h2>
+<p>A triage tool scored patients at a <strong>rural clinic that can review only 10 patients</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Threshold</th>
+<th>Patients flagged</th>
+<th>Urgent patients missed</th>
+<th>False alarms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.40</td>
+<td>24</td>
+<td>2</td>
+<td>14</td>
+</tr>
+<tr>
+<td>0.60</td>
+<td>9</td>
+<td>4</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>At <strong>0.40</strong> the clinic can't see everyone it flags.</li>
+<li>At <strong>0.60</strong> it fits its 10 places, but <strong>misses 4 urgent patients</strong>, so it needs a second safety net for them.</li>
+<li>Watch out: "at or above" means a score of <strong>exactly</strong> 0.50 <em>is</em> flagged at a 0.50 threshold.</li>
+</ul>
+<h2>The cost proxy case</h2>
+<p>A US care algorithm predicted health-care <strong>costs</strong> instead of <strong>how sick people were</strong>. Patients who got less care for reasons other than health (for example, less access to doctors) looked healthier than they were, so they were offered less help.</p>
+<h2>Accountability (WHO)</h2>
+<p>The World Health Organization says AI in health must be used by <strong>trained people</strong>, <strong>humans stay responsible</strong>, and anyone harmed needs <strong>a way to question the decision</strong>.</p>
+<h2>The design brief: what goes wrong in each part</h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Weak version</th>
+<th>Better version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Label</td>
+<td>Number of past visits (a proxy)</td>
+<td>A direct health measure, such as danger signs today</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>Records from a city hospital in another country</td>
+<td>Local records, or test on local patients first</td>
+</tr>
+<tr>
+<td>Threshold</td>
+<td>0.90 "so the nurse is not bothered"</td>
+<td>Set from how many patients staff can see</td>
+</tr>
+<tr>
+<td>Human check</td>
+<td>None; the tool decides</td>
+<td>A nurse reviews every flag and can overrule</td>
+</tr>
+<tr>
+<td>Group check</td>
+<td>"Not needed, it's 95% accurate"</td>
+<td>Compare results for each group before launch</td>
+</tr>
+</tbody>
+</table>
+<h2>Jobs</h2>
+<table>
+<thead>
+<tr>
+<th>Growing</th>
+<th>Shrinking roles or tasks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nursing professionals</td>
+<td>Orderlies</td>
+</tr>
+<tr>
+<td>Health data and clinical informatics staff</td>
+<td>Medical transcription</td>
+</tr>
+<tr>
+<td>Biomedical engineers</td>
+<td>Administrative and medical-secretary work</td>
+</tr>
+</tbody>
+</table>
+<h2>Check yourself</h2>
+<p><strong>1.</strong> A clinic lowers its threshold from 0.60 to 0.40. Name one good and one bad result.</p>
+<details><summary>Show answer</summary><div class="ans"><p><strong>Good:</strong> fewer urgent patients are missed (4 → 2). <strong>Bad:</strong> many more false alarms (1 → 14), and 24 flagged patients is more than the clinic can see.</p></div></details>
+<p><strong>2.</strong> Why was "health-care costs" a bad label for "who needs extra care"?</p>
+<details><summary>Show answer</summary><div class="ans"><p>It is a <strong>proxy</strong>. People who got less care for reasons other than health (such as less access to doctors) cost less, so they looked healthier than they were.</p></div></details>
+<hr />
+<p><a href="#how-ai-tools-work">← How every AI tool works</a> · <a href="#home">Contents</a> · <a href="#finance">Unit 2: Finance →</a></p></section><section id="finance"><h1>Unit 2: Finance</h1>
+<p><em>Step 5 of 10</em></p>
+<blockquote>
+<p><strong>In one sentence:</strong> a credit scorecard can be accurate and still unfair because of the measures it uses; people refused a loan deserve a clear reason and a way to improve.</p>
+</blockquote>
+<h2>Where AI already works in finance</h2>
+<p>Spotting <strong>fraud</strong> in card payments · deciding on <strong>loans</strong> · <strong>robo-advisers</strong> that suggest investments · customer <strong>chatbots</strong> · checking for <strong>money laundering</strong>.</p>
+<h2>Fraud: the same two mistakes</h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Miss</strong></td>
+<td>A stolen card keeps working</td>
+</tr>
+<tr>
+<td><strong>False alarm</strong></td>
+<td>An honest customer's card is blocked</td>
+</tr>
+</tbody>
+</table>
+<p>Banks often send a <strong>second check</strong> (like a code to your phone) instead of blocking outright.</p>
+<h2>The Scorecard Lab in 60 seconds</h2>
+<ul>
+<li>A lender adds up <strong>points</strong> for each feature of an applicant.</li>
+<li>Some features were <strong>proxies</strong>, like <em>how long someone has had a credit card</em>.</li>
+<li>Young people, and people who never had a card but always repay, <strong>lose points for reasons that have nothing to do with repaying</strong>.</li>
+<li>With the proxies the top score was <strong>130</strong>; without them it was <strong>90</strong>, so the cut-off had to change too.</li>
+</ul>
+<h2>The denial letter</h2>
+<p>Applicant <strong>A19</strong> scored <strong>45</strong> against a cut-off of <strong>50</strong>. A fair letter:</p>
+<ol>
+<li>tells the person their score and the cut-off,</li>
+<li>gives the <strong>main reason</strong> (here: missing points for on-time payments),</li>
+<li>gives <strong>steps that would add points</strong>,</li>
+<li>is written so the applicant can understand it and act on it.</li>
+</ol>
+<h2>Designing a fairer scorecard</h2>
+<ul>
+<li>Remove proxies.</li>
+<li>Add a <strong>review band</strong>: scores just under the cut-off go to a person, not an automatic "no".</li>
+<li>Give each refusal a <strong>main reason</strong>.</li>
+<li><strong>Red-team</strong> the design.</li>
+<li>Record every change and why in the <strong>change log</strong>.</li>
+</ul>
+<h2>Two lenses</h2>
+<table>
+<thead>
+<tr>
+<th>Richer countries</th>
+<th>Developing countries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Most adults have a credit history, so the risk is unfair proxies <strong>inside</strong> it.</td>
+<td>Mobile money and phone records let lenders reach people with <strong>no bank history at all</strong>: a big opportunity, if the data is used fairly and with permission.</td>
+</tr>
+</tbody>
+</table>
+<h2>Jobs</h2>
+<table>
+<thead>
+<tr>
+<th>Growing</th>
+<th>Shrinking</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fintech engineers</td>
+<td>Bank tellers</td>
+</tr>
+<tr>
+<td>Big data specialists</td>
+<td>Accountants and auditors (routine checking)</td>
+</tr>
+<tr>
+<td>Security management specialists</td>
+<td>Clerical and data-entry work</td>
+</tr>
+</tbody>
+</table>
+<h2>Check yourself</h2>
+<p><strong>1.</strong> A scorecard gives points for "owns a car". Use the proxy test.</p>
+<details><summary>Show answer</summary><div class="ans"><p>The goal is "will this person repay?". People without a car (city dwellers, younger people, people who use public transport) lose points for reasons unrelated to repaying. So it is an <strong>unfair proxy</strong>.</p></div></details>
+<p><strong>2.</strong> What makes a denial letter fair?</p>
+<details><summary>Show answer</summary><div class="ans"><p>It gives the <strong>score and cut-off</strong>, the <strong>main reason</strong>, and <strong>steps that would help</strong>, in words the applicant understands.</p></div></details>
+<hr />
+<p><a href="#health-care">← Unit 1: Health care</a> · <a href="#home">Contents</a> · <a href="#manufacturing">Unit 3: Manufacturing →</a></p></section><section id="manufacturing"><h1>Unit 3: Manufacturing</h1>
+<p><em>Step 6 of 10</em></p>
+<blockquote>
+<p><strong>In one sentence:</strong> factory AI mostly checks quality and predicts breakdowns; it learns only the faults it was shown, and it changes workers' tasks more than it removes jobs.</p>
+</blockquote>
+<h2>The two main uses</h2>
+<ol>
+<li><strong>Cameras</strong> that check parts for defects.</li>
+<li><strong>Sensors</strong> that predict when a machine will fail.</li>
+</ol>
+<h2>The Defect Lab in 60 seconds</h2>
+<ul>
+<li>Your camera model learned from <strong>10 good</strong> and <strong>5 torn</strong> parts, then you tested it on bag B (T01–T10).</li>
+<li>Most models <strong>missed more defects than they raised false alarms</strong>, because they saw far more good examples and leaned towards "Good".</li>
+<li>In a car factory a <strong>miss is worse</strong>: a bad part can end up in a car.</li>
+</ul>
+<h2>A new kind of fault (Session 10)</h2>
+<p>The model met a fault it had <strong>never seen</strong> (stained parts, N01–N05) and called most of them "Good".</p>
+<p><strong>The fix:</strong> add examples of the new fault to training → retrain → test again on parts it has <strong>not</strong> seen.</p>
+<h2>The Sensor Lab: three kinds of maintenance</h2>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fix on breakdown</td>
+<td>Repair it after it breaks</td>
+</tr>
+<tr>
+<td>Scheduled</td>
+<td>Service it on a timetable, whatever its condition</td>
+</tr>
+<tr>
+<td><strong>Predictive</strong></td>
+<td>Use sensor data (like vibration) to fix it <strong>before</strong> it fails</td>
+</tr>
+</tbody>
+</table>
+<p>You set an alert threshold on vibration: <strong>low</strong> = more false alerts; <strong>high</strong> = a missed failure. Same trade-off as triage and fraud.</p>
+<h2>Watching workers</h2>
+<ul>
+<li><strong>2024:</strong> France's privacy regulator fined <strong>Amazon France Logistique €32 million</strong> for using scanner data to track workers too closely.</li>
+<li><strong>EU AI Act:</strong> tools that <strong>guess workers' emotions are banned</strong> at work. Tools that <strong>monitor</strong> workers are <strong>high-risk</strong>, and workers must be told first.</li>
+</ul>
+<h2>The task map</h2>
+<table>
+<thead>
+<tr>
+<th>What happens to the task</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI takes over</strong></td>
+<td>Routine checking and recording</td>
+</tr>
+<tr>
+<td><strong>Changes</strong></td>
+<td>The inspector now reviews the camera's flags</td>
+</tr>
+<tr>
+<td><strong>Stays human</strong></td>
+<td>Judgement, repair, taking responsibility</td>
+</tr>
+</tbody>
+</table>
+<h2>Two lenses</h2>
+<p>The world's most advanced factories are in richer countries, but <strong>Morocco, Mexico, Thailand and Malaysia</strong> are growing fast as places where cars and electronics are made, creating new technician jobs.</p>
+<h2>Jobs</h2>
+<table>
+<thead>
+<tr>
+<th>Growing</th>
+<th>Shrinking</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semiconductor technicians</td>
+<td>Checking parts by eye (a task)</td>
+</tr>
+<tr>
+<td>Connected-sensor (Internet of Things) specialists</td>
+<td>Stock-keeping and material-recording clerks</td>
+</tr>
+<tr>
+<td>Industrial machinery maintenance mechanics</td>
+<td>Routine machine-operation tasks</td>
+</tr>
+</tbody>
+</table>
+<h2>Check yourself</h2>
+<p><strong>1.</strong> Why did most Defect Lab models miss defects more often than they raised false alarms?</p>
+<details><summary>Show answer</summary><div class="ans"><p>They saw <strong>far more good examples</strong> (10) than defect examples (5), so they <strong>leaned towards "Good"</strong>.</p></div></details>
+<p><strong>2.</strong> A manager wants a camera that tracks whether workers are smiling. Allowed under the EU AI Act?</p>
+<details><summary>Show answer</summary><div class="ans"><p><strong>No.</strong> Guessing workers' emotions at work is <strong>banned</strong>.</p></div></details>
+<hr />
+<p><a href="#finance">← Unit 2: Finance</a> · <a href="#home">Contents</a> · <a href="#agriculture">Unit 4: Agriculture →</a></p></section><section id="agriculture"><h1>Unit 4: Agriculture</h1>
+<p><em>Step 7 of 10</em></p>
+<blockquote>
+<p><strong>In one sentence:</strong> a farm AI tool trained in one place can fail in another; forecasts should come as ranges; and farmers should control the data their farms produce.</p>
+</blockquote>
+<h2>The sector</h2>
+<ul>
+<li>About <strong>1.23 billion</strong> people work in food systems worldwide; <strong>857 million</strong> on farms, boats or in forests.</li>
+<li>Most farms in developing countries are <strong>small family farms</strong>, and phone apps can bring them expert advice.</li>
+<li>One piece of advice costs about <strong>$30</strong> by farm visit, <strong>$3</strong> by phone, <strong>$0.30</strong> by a digital tool (FAO estimate).</li>
+</ul>
+<h2>The Leaf Lab in 60 seconds</h2>
+<ul>
+<li>You trained a model on <strong>clean lab photos</strong> of tomato leaves (Healthy or Blight).</li>
+<li>You tested it on <strong>8 lab photos</strong> and <strong>8 field photos</strong>.</li>
+<li>Most models scored <strong>much lower on field photos</strong>, often while still showing <strong>high confidence</strong>.</li>
+<li>A famous 2016 study found the same: <strong>99.35%</strong> on lab-style photos, <strong>31.4%</strong> on photos taken in other conditions.</li>
+</ul>
+<p><strong>Why?</strong> The model learned the clean background and lighting, not only the disease.</p>
+<p><strong>The fix:</strong> add field photos from many farms, phones and seasons, and show <em>"not sure, ask an expert"</em> when confidence is low.</p>
+<h2>Forecasting a harvest (Session 12)</h2>
+<ul>
+<li>A model uses past <strong>rainfall</strong> and <strong>harvests</strong> to predict how much a field will produce.</li>
+<li>Every forecast misses by a typical amount, so a good forecast is a <strong>range</strong> (e.g. <em>3.2 to 4.0 tonnes per hectare</em>), not one exact number.</li>
+<li>If the climate shifts, <strong>older years become a weaker guide</strong> to the future.</li>
+</ul>
+<h2>Whose farm data is it? (Session 13)</h2>
+<ul>
+<li>Apps like Plantix collect millions of farmer photos, <strong>tagged with place and time</strong>.</li>
+<li>The <strong>EU's 2018 code of conduct</strong> on farm data: the farmer who creates the data decides who uses it, gives clear permission, and shares in the benefits.</li>
+<li>A fair data agreement covers <strong>four things</strong>:
+  1. who <strong>owns</strong> the data
+  2. <strong>consent</strong>
+  3. <strong>benefit-sharing</strong>
+  4. the <strong>right to withdraw</strong></li>
+</ul>
+<h2>Jobs</h2>
+<table>
+<thead>
+<tr>
+<th>Growing</th>
+<th>Shrinking</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Farmworkers</strong>: the biggest job growth of any job worldwide, about +35 million by 2030</td>
+<td>Farming's share of jobs in richer countries</td>
+</tr>
+<tr>
+<td>Food processing workers</td>
+<td>Some on-farm manual tasks</td>
+</tr>
+<tr>
+<td>Digital farm advisers</td>
+<td>One-to-one advice visits as the only way farmers get help</td>
+</tr>
+</tbody>
+</table>
+<h2>Check yourself</h2>
+<p><strong>1.</strong> A model gets 8 of 8 lab photos right and 4 of 8 field photos right. What is the drop in accuracy?</p>
+<details><summary>Show answer</summary><div class="ans"><p>Lab 8/8 = <strong>100%</strong>. Field 4/8 = <strong>50%</strong>. Drop = <strong>50 percentage points</strong>.</p></div></details>
+<p><strong>2.</strong> Name the four things a fair farm-data agreement covers.</p>
+<details><summary>Show answer</summary><div class="ans"><p><strong>Ownership, consent, benefit-sharing, and the right to withdraw.</strong></p></div></details>
+<hr />
+<p><a href="#manufacturing">← Unit 3: Manufacturing</a> · <a href="#home">Contents</a> · <a href="#big-ideas">Big ideas across units →</a></p></section><section id="big-ideas"><h1>Big ideas across units</h1>
+<p><em>Step 8 of 10</em></p>
+<p>The same five ideas came back in every sector. Many exam questions test whether you can <strong>spot one of them in a new situation</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Big idea</th>
+<th>Health</th>
+<th>Finance</th>
+<th>Manufacturing</th>
+<th>Agriculture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Thresholds trade misses for false alarms</strong></td>
+<td>Triage cut-off 0.40 vs 0.60</td>
+<td>Blocking a card vs letting fraud through</td>
+<td>Vibration alert level</td>
+<td>Trusting a low-confidence leaf answer</td>
+</tr>
+<tr>
+<td><strong>Training data must match real use</strong></td>
+<td>City hospital data at a rural post</td>
+<td>Credit history only for people who had cards</td>
+<td>New stained fault never seen</td>
+<td>Lab leaf photos vs field photos</td>
+</tr>
+<tr>
+<td><strong>Proxies can be unfair</strong></td>
+<td>Cost instead of illness</td>
+<td>Card history instead of reliability</td>
+<td>Scanner idle time instead of good work</td>
+<td>App photos show disease only where farmers have phones</td>
+</tr>
+<tr>
+<td><strong>People stay accountable</strong></td>
+<td>Nurse reviews every flag</td>
+<td>Review band and a clear denial reason</td>
+<td>Inspector checks the camera's flags</td>
+<td>Ask an expert when unsure</td>
+</tr>
+<tr>
+<td><strong>Jobs change task by task</strong></td>
+<td>Transcription shrinks; informatics grows</td>
+<td>Tellers shrink; fintech grows</td>
+<td>Checking by eye shrinks; maintenance grows</td>
+<td>Advice visits shrink; digital advisers grow</td>
+</tr>
+</tbody>
+</table>
+<h2>How to answer a "what should they do?" question</h2>
+<p>Look for the answer that:</p>
+<ul>
+<li>✅ keeps a <strong>trained human</strong> involved,</li>
+<li>✅ <strong>tests on data like the real situation</strong>,</li>
+<li>✅ fits the <strong>threshold to what people can handle</strong>,</li>
+<li>✅ <strong>tells the people affected</strong> what is happening.</li>
+</ul>
+<h2>Check yourself</h2>
+<p><strong>1.</strong> A school's essay-grading AI was trained only on essays from native English speakers. Which big idea is this?</p>
+<details><summary>Show answer</summary><div class="ans"><p><strong>Training data must match real use.</strong> It may grade students who write differently, such as English learners, unfairly. Test it on every group of students first.</p></div></details>
+<hr />
+<p><a href="#agriculture">← Unit 4: Agriculture</a> · <a href="#home">Contents</a> · <a href="#practice-questions">Practice questions →</a></p></section><section id="practice-questions"><h1>Practice questions</h1>
+<p><em>Step 9 of 10</em></p>
+<p>Try these like a mini exam: <strong>pick one answer</strong>, <em>then</em> click to check. Write your answers down first so you can't cheat yourself!</p>
+<h2>Health care</h2>
+<p><strong>1.</strong> A skin-check app gives a photo of a mole a score of 0.88. Which statement is best?</p>
+<ul>
+<li><strong>A.</strong> There is exactly an 88% chance that this person has skin cancer.</li>
+<li><strong>B.</strong> The photo looks like past cancer photos it learned from; a doctor should check.</li>
+<li><strong>C.</strong> The app has been right on 88 out of every 100 photos it has checked.</li>
+<li><strong>D.</strong> The mole is 88% abnormal, so it must be removed straight away.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>B.</strong> A score says how much a case looks like past positive cases. It is not a diagnosis or an exact chance.</p></div></details>
+<p><strong>2.</strong> A clinic can review 20 patients a day. At a threshold of 0.30, its triage tool flags 45 patients. What should the clinic do?</p>
+<ul>
+<li><strong>A.</strong> Lower the threshold so that no urgent patient is ever missed.</li>
+<li><strong>B.</strong> Keep 0.30 and choose 20 of the flagged patients at random.</li>
+<li><strong>C.</strong> Stop using the tool and see patients in the order they arrive.</li>
+<li><strong>D.</strong> Raise the threshold to fit 20 places, and plan how to catch the extra misses.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>D.</strong> Flagging more patients than staff can see helps no one. Fit the threshold to capacity and add a safety net for misses.</p></div></details>
+<p><strong>3.</strong> A hospital wants to find patients who need extra help at home. It measures how many times each patient called the hospital helpline. Who could this misjudge?</p>
+<ul>
+<li><strong>A.</strong> Patients who are very sick and call often.</li>
+<li><strong>B.</strong> Patients who live close to the hospital.</li>
+<li><strong>C.</strong> Patients without a phone, or who do not speak the helpline's language.</li>
+<li><strong>D.</strong> No one, because calls always show who needs help.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>C.</strong> Proxy test: people without a phone call less for reasons that have nothing to do with need.</p></div></details>
+<p><strong>4.</strong> An AI tool marks a patient's X-ray as normal. The doctor signs it off without looking. The patient was ill. Which statement matches the WHO principle on accountability?</p>
+<ul>
+<li><strong>A.</strong> The doctor and hospital stay responsible, and the patient needs a way to challenge the decision.</li>
+<li><strong>B.</strong> Only the software company is responsible, because its tool made the mistake.</li>
+<li><strong>C.</strong> No one is responsible, because a machine made the decision.</li>
+<li><strong>D.</strong> The patient should have checked the X-ray for themselves.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>A.</strong> WHO: humans stay accountable, and people harmed need a way to challenge the decision.</p></div></details>
+<h2>Finance</h2>
+<p><strong>5.</strong> A bank lowers the threshold on its card-fraud tool. What is most likely to happen?</p>
+<ul>
+<li><strong>A.</strong> Fewer frauds are caught, and fewer honest cards are blocked.</li>
+<li><strong>B.</strong> The tool becomes more accurate for every customer.</li>
+<li><strong>C.</strong> More honest customers get a block or a second check, and fewer frauds slip through.</li>
+<li><strong>D.</strong> Nothing changes for customers; only the number on the screen changes.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>C.</strong> A lower threshold flags more: fewer misses, more false alarms.</p></div></details>
+<p><strong>6.</strong> A lender's scorecard gives points for "years living at the same address". Who could be unfairly marked down?</p>
+<ul>
+<li><strong>A.</strong> People with high incomes.</li>
+<li><strong>B.</strong> Young people and people who moved for work or study, even if they always repay.</li>
+<li><strong>C.</strong> People who already own a home.</li>
+<li><strong>D.</strong> No one, because address history always shows who is reliable.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>B.</strong> Moving house says nothing about repaying. It is a proxy that marks down young and mobile people.</p></div></details>
+<p><strong>7.</strong> An applicant scores 47. The cut-off is 50. Which denial letter is fairest?</p>
+<ul>
+<li><strong>A.</strong> "Your application has been declined by our system."</li>
+<li><strong>B.</strong> "You scored 47. Please do not apply again."</li>
+<li><strong>C.</strong> "Our AI decided you are high-risk. All decisions are final."</li>
+<li><strong>D.</strong> "You scored 47; the cut-off is 50. Main reason: no record of on-time payments. Paying a bill on time for 6 months adds points."</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>D.</strong> A fair letter gives the score, the main reason and a step that would help.</p></div></details>
+<p><strong>8.</strong> A fairer scorecard adds a "review band". What does that mean?</p>
+<ul>
+<li><strong>A.</strong> Applicants just below the cut-off are checked by a person instead of getting an automatic no.</li>
+<li><strong>B.</strong> Applicants pay a fee to have their score reviewed.</li>
+<li><strong>C.</strong> The bank checks the AI tool once a year.</li>
+<li><strong>D.</strong> Everyone below the cut-off is refused more quickly.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>A.</strong> The review band sends close cases to a person instead of an automatic "no".</p></div></details>
+<h2>Manufacturing</h2>
+<p><strong>9.</strong> A defect camera is trained on 300 photos of good parts and 10 photos of cracked parts. What problem is most likely?</p>
+<ul>
+<li><strong>A.</strong> It raises far too many false alarms on good parts.</li>
+<li><strong>B.</strong> It leans towards "Good", so it misses cracked parts.</li>
+<li><strong>C.</strong> It cannot recognise good parts at all.</li>
+<li><strong>D.</strong> It will be 100% accurate, because it saw so many photos.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>B.</strong> With so few defect examples, the model leans towards "Good" and misses defects.</p></div></details>
+<p><strong>10.</strong> A camera was trained only on cracked parts. The factory now gets parts with scratches. What should the team do?</p>
+<ul>
+<li><strong>A.</strong> Lower the threshold so the camera flags far more parts of every kind as defects.</li>
+<li><strong>B.</strong> Keep the model as it is, because it was very accurate on cracks last month.</li>
+<li><strong>C.</strong> Add scratched parts to training, retrain, then test on new scratched parts.</li>
+<li><strong>D.</strong> Test it again using the same scratched photos they just used to train it.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>C.</strong> A model only knows faults it was shown. Retrain with the new fault, then test fairly on unseen parts.</p></div></details>
+<p><strong>11.</strong> A factory in the EU wants cameras that tell managers when workers look bored or stressed. Under the EU AI Act, this is…</p>
+<ul>
+<li><strong>A.</strong> allowed, as long as workers agree by email.</li>
+<li><strong>B.</strong> high-risk, but allowed if workers are told first.</li>
+<li><strong>C.</strong> allowed, because the factory already has cameras.</li>
+<li><strong>D.</strong> banned: tools that guess workers' emotions are not allowed at work.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>D.</strong> Emotion recognition at work is banned. Monitoring workers (B) is high-risk, but this tool goes further.</p></div></details>
+<p><strong>12.</strong> What is predictive maintenance?</p>
+<ul>
+<li><strong>A.</strong> Using sensor readings, such as vibration, to fix a machine before it fails.</li>
+<li><strong>B.</strong> Fixing a machine only after it breaks down.</li>
+<li><strong>C.</strong> Servicing every machine every three months, whatever its condition.</li>
+<li><strong>D.</strong> Replacing all the factory's machines with robots.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>A.</strong> Predictive maintenance uses sensor data to act before a failure. B is fixing on breakdown; C is scheduled servicing.</p></div></details>
+<h2>Agriculture</h2>
+<p><strong>13.</strong> A leaf model gets 100% on lab photos but 50% on field photos. What is the most likely reason?</p>
+<ul>
+<li><strong>A.</strong> The farmer's phone camera is broken.</li>
+<li><strong>B.</strong> Field photos have soil, shadows and many leaves, unlike its training photos.</li>
+<li><strong>C.</strong> Plant disease looks different in every country, so AI can never work on farms.</li>
+<li><strong>D.</strong> The model forgot what it learned overnight.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>B.</strong> The model learned lab backgrounds and light. Field photos look different, so accuracy drops.</p></div></details>
+<p><strong>14.</strong> Which harvest forecast is most useful to a farmer?</p>
+<ul>
+<li><strong>A.</strong> "Exactly 3.2 tonnes per hectare."</li>
+<li><strong>B.</strong> "More than last year."</li>
+<li><strong>C.</strong> "Between 2.8 and 3.6 tonnes per hectare in a normal-rain year."</li>
+<li><strong>D.</strong> "3.2 tonnes per hectare, guaranteed by the model."</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>C.</strong> Forecasts miss by a typical amount, so a range is honest and more useful.</p></div></details>
+<p><strong>15.</strong> A farming app wants to sell farmers' photos and locations to a fertiliser company. Which approach fits the EU code on farm data?</p>
+<ul>
+<li><strong>A.</strong> Ask each farmer first, explain the use, and share the benefits.</li>
+<li><strong>B.</strong> Sell it, because the company built the app that collected it, so the company owns it.</li>
+<li><strong>C.</strong> Sell it after removing the farmers' names, without asking.</li>
+<li><strong>D.</strong> Never collect any farm data at all.</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>A.</strong> The farmer who creates the data decides who uses it, gives permission and shares in benefits.</p></div></details>
+<p><strong>16.</strong> According to the World Economic Forum (2025), which job is expected to grow the most worldwide by 2030?</p>
+<ul>
+<li><strong>A.</strong> Bank tellers</li>
+<li><strong>B.</strong> Medical transcriptionists</li>
+<li><strong>C.</strong> Data-entry clerks</li>
+<li><strong>D.</strong> Farmworkers</li>
+</ul>
+<details><summary>Show answer</summary><div class="ans"><p><strong>D.</strong> Farmworkers: about +35 million by 2030, the largest growth of any job. The others are shrinking.</p></div></details>
+<h2>How did you do?</h2>
+<table>
+<thead>
+<tr>
+<th>Score</th>
+<th>What to do next</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14–16</td>
+<td>You're ready. Try the short answers next.</td>
+</tr>
+<tr>
+<td>10–13</td>
+<td>Reread the pages for the units where you lost points.</td>
+</tr>
+<tr>
+<td>Under 10</td>
+<td>Go back to <a href="#key-words">Key words</a> and <a href="#how-ai-tools-work">How every AI tool works</a>, then try again.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><a href="#big-ideas">← Big ideas across units</a> · <a href="#home">Contents</a> · <a href="#short-answers">Short-answer practice →</a></p></section><section id="short-answers"><h1>Short-answer practice</h1>
+<p><em>Step 10 of 10</em></p>
+<p>Write <strong>2–4 sentences</strong> for each one. Then click to compare with the model answer. The numbers in <strong>(brackets)</strong> show where the points come from.</p>
+<p><strong>Sentence starters:</strong>
+- <em>"The model was trained on … so when it saw … it …"</em>
+- <em>"This is a proxy because … get less of it for reasons that have nothing to do with …"</em>
+- <em>"The people who bear the cost are … because …"</em></p>
+<h2>Question 17 (3 points)</h2>
+<p>A clinic raises its triage threshold from 0.50 to 0.70 so nurses have fewer patients to see. Who bears the cost of this change? Give one way the clinic could protect them.</p>
+<details><summary>Show a model answer</summary><div class="ans"><ul>
+<li>Urgent patients who score between 0.50 and 0.70 are no longer flagged, so they are missed and wait longer <strong>(1)</strong>.</li>
+<li>These patients bear the cost, not the nurses <strong>(1)</strong>.</li>
+<li>One protection: a nurse quickly checks everyone between 0.50 and 0.70, or anyone with danger signs always sees a nurse <strong>(1)</strong>.</li>
+</ul></div></details>
+<h2>Question 18 (3 points)</h2>
+<p>A lender wants to give points to applicants who own a smartphone. Use the proxy test to explain whether this is fair.</p>
+<details><summary>Show a model answer</summary><div class="ans"><ul>
+<li>The real goal is "will this person repay?" <strong>(1)</strong>.</li>
+<li>People without a smartphone, such as older or poorer people, would lose points for a reason that has nothing to do with repaying <strong>(1)</strong>.</li>
+<li>So it is an unfair proxy; use a direct measure such as a record of on-time payments <strong>(1)</strong>.</li>
+</ul></div></details>
+<h2>Question 19 (3 points)</h2>
+<p>A camera now checks parts on a production line. Name one inspector task the AI takes over, one task that changes, and one task that stays human. Say why for the one that stays human.</p>
+<details><summary>Show a model answer</summary><div class="ans"><ul>
+<li>Takes over: checking every part by eye, or recording counts <strong>(1)</strong>.</li>
+<li>Changes: the inspector now reviews the parts the camera flags <strong>(1)</strong>.</li>
+<li>Stays human: deciding what to do about a new kind of fault, repairing the machine, or signing off a batch, because it needs judgement and someone accountable <strong>(1)</strong>.</li>
+</ul></div></details>
+<h2>Question 20 (4 points)</h2>
+<p>A leaf-disease app works well in India but often gives wrong answers in your country. Explain why, using the words <em>training data</em>. Suggest two fixes, including how the new photos should be collected fairly.</p>
+<details><summary>Show a model answer</summary><div class="ans"><ul>
+<li>The app's training data came from fields, crops, phones and light in India, so photos from your country look different and the model gets them wrong <strong>(2)</strong>.</li>
+<li>Fix 1: add local photos to the training data, and test on local photos it has not seen <strong>(1)</strong>.</li>
+<li>Fix 2: collect those photos with farmers' clear permission, explain how they'll be used, share the benefits, and let farmers withdraw <strong>(1)</strong>.</li>
+<li>Also accepted: show "not sure, ask an expert" when confidence is low.</li>
+</ul></div></details>
+<h2>You're done! 🎉</h2>
+<p>You've worked through the whole guide. The night before the exam, reread <a href="#key-words">Key words</a> and <a href="#big-ideas">Big ideas across units</a>. Good luck!</p>
+<hr />
+<p><a href="#practice-questions">← Practice questions</a> · <a href="#home">Contents</a> · <a href="#home">Back to the README ↩</a></p></section></main></div>
+<script>
+function show(){var id=(location.hash||'#home').slice(1);if(!document.getElementById(id))id='home';
+document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id===id)});
+document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.id===id)});
+document.getElementById('nav').classList.remove('open');window.scrollTo(0,0);}
+window.addEventListener('hashchange',show);show();
+document.getElementById('menu').onclick=function(){document.getElementById('nav').classList.toggle('open')};
+</script></body></html>
